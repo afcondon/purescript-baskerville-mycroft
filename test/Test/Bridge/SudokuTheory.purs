@@ -12,8 +12,8 @@ import Prelude
 import Baskerville.Conformance.Smt (SmtTheory)
 import Mycroft.SExpr (SExpr(..))
 import Mycroft.SmtLib (Term(..), andT, app, distinct, eqT, intLit, notT, var)
-import Sudoku.Board (Cell(..), Digit(..), Placement, allCells, allDigits, units)
-import Sudoku.Rules (SudokuClaim(..))
+import Test.Bridge.Sudoku.Board (Cell(..), Digit(..), Placement, allCells, allDigits, units)
+import Test.Bridge.Sudoku.Rules (SudokuClaim(..))
 
 cellVar :: Cell -> Term
 cellVar (Cell i) = var ("cell" <> show i)

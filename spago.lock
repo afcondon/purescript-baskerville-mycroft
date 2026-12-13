@@ -43,10 +43,12 @@
         "test": {
           "dependencies": [
             "assert",
-            "baskerville-sudoku",
             "console",
+            "control",
             "effect",
-            "strings"
+            "integers",
+            "strings",
+            "tuples"
           ]
         }
       }
@@ -702,11 +704,6 @@
     },
     "extra_packages": {
       "baskerville-core": "0.1.3",
-      "baskerville-sudoku": {
-        "git": "https://github.com/afcondon/purescript-baskerville.git",
-        "ref": "v0.1.3",
-        "subdir": "examples/sudoku"
-      },
       "mycroft": "0.1.1"
     }
   },
@@ -731,12 +728,6 @@
         "transformers",
         "unsafe-coerce"
       ]
-    },
-    "arraybuffer-types": {
-      "type": "registry",
-      "version": "3.0.2",
-      "integrity": "sha256-p05cJnSkyeoB7VHzMyc2Eb1RwUaB7Nl0sQSqEGNEUD8=",
-      "dependencies": []
     },
     "arrays": {
       "type": "registry",
@@ -781,26 +772,6 @@
         "maybe",
         "ordered-collections",
         "prelude"
-      ]
-    },
-    "baskerville-sudoku": {
-      "type": "git",
-      "url": "https://github.com/afcondon/purescript-baskerville.git",
-      "rev": "86012e7007ccb98e197195a4e48af6df45ece70a",
-      "subdir": "examples/sudoku",
-      "dependencies": [
-        "arrays",
-        "baskerville-core",
-        "console",
-        "effect",
-        "foldable-traversable",
-        "integers",
-        "maybe",
-        "node-process",
-        "ordered-collections",
-        "prelude",
-        "strings",
-        "tuples"
       ]
     },
     "bifunctors": {
@@ -963,42 +934,6 @@
         "tuples"
       ]
     },
-    "foreign": {
-      "type": "registry",
-      "version": "7.0.0",
-      "integrity": "sha256-jiDRMVQfovGsbbA/FzbzYf6iWk9i2b5gNrIjz+gFfsI=",
-      "dependencies": [
-        "either",
-        "functions",
-        "integers",
-        "lists",
-        "maybe",
-        "prelude",
-        "strings",
-        "transformers",
-        "unsafe-coerce"
-      ]
-    },
-    "foreign-object": {
-      "type": "registry",
-      "version": "4.1.0",
-      "integrity": "sha256-x/Q7r80z/vmHRKvPwhYmHP/DnJciPtsyGfRTMzayKIU=",
-      "dependencies": [
-        "arrays",
-        "foldable-traversable",
-        "functions",
-        "gen",
-        "lists",
-        "maybe",
-        "prelude",
-        "st",
-        "tailrec",
-        "tuples",
-        "typelevel-prelude",
-        "unfoldable",
-        "unsafe-coerce"
-      ]
-    },
     "functions": {
       "type": "registry",
       "version": "6.0.0",
@@ -1145,75 +1080,6 @@
         "safe-coerce"
       ]
     },
-    "node-buffer": {
-      "type": "registry",
-      "version": "9.0.0",
-      "integrity": "sha256-RdQjilmEHqsT4fwpCr8Mavw8KTafYrS3ZM6zeAAVAl8=",
-      "dependencies": [
-        "arraybuffer-types",
-        "effect",
-        "functions",
-        "maybe",
-        "nullable",
-        "partial",
-        "prelude",
-        "st",
-        "unsafe-coerce"
-      ]
-    },
-    "node-event-emitter": {
-      "type": "registry",
-      "version": "3.0.0",
-      "integrity": "sha256-wodx71NxJBPXOaawFn01V1ByYB2vT+I3RuV2giOVKMg=",
-      "dependencies": [
-        "effect",
-        "either",
-        "functions",
-        "maybe",
-        "nullable",
-        "prelude",
-        "unsafe-coerce"
-      ]
-    },
-    "node-process": {
-      "type": "registry",
-      "version": "11.2.0",
-      "integrity": "sha256-onzKeNmaeYfN3HSDPqSFTrrP2Yl9tnVsfKKhnf2plxM=",
-      "dependencies": [
-        "effect",
-        "exceptions",
-        "foreign",
-        "foreign-object",
-        "maybe",
-        "node-event-emitter",
-        "node-streams",
-        "nullable",
-        "posix-types",
-        "prelude",
-        "strings"
-      ]
-    },
-    "node-streams": {
-      "type": "registry",
-      "version": "9.0.1",
-      "integrity": "sha256-yuVGm/R/tBr4Nphi+a1a984Z0fkmN9Q5wWtSmbmJTpA=",
-      "dependencies": [
-        "aff",
-        "arrays",
-        "effect",
-        "either",
-        "exceptions",
-        "maybe",
-        "node-buffer",
-        "node-event-emitter",
-        "nullable",
-        "prelude",
-        "refs",
-        "st",
-        "tailrec",
-        "unsafe-coerce"
-      ]
-    },
     "nonempty": {
       "type": "registry",
       "version": "7.0.0",
@@ -1225,16 +1091,6 @@
         "prelude",
         "tuples",
         "unfoldable"
-      ]
-    },
-    "nullable": {
-      "type": "registry",
-      "version": "6.0.0",
-      "integrity": "sha256-CDAZk+L9Sc0GCFTkE8n+qdp4Ys8avvnkU+m2hVALt7M=",
-      "dependencies": [
-        "functions",
-        "maybe",
-        "prelude"
       ]
     },
     "numbers": {
@@ -1300,16 +1156,6 @@
       "version": "4.0.0",
       "integrity": "sha256-mdrlJBAgFMh79hNRW39uv7c+BwnnaOrAMmdh7+VhEhs=",
       "dependencies": []
-    },
-    "posix-types": {
-      "type": "registry",
-      "version": "6.0.0",
-      "integrity": "sha256-Je5jG439F/SFO/IvVevZnWVxDIonrehlKuJkefP2lHE=",
-      "dependencies": [
-        "maybe",
-        "newtype",
-        "prelude"
-      ]
     },
     "prelude": {
       "type": "registry",
@@ -1436,15 +1282,6 @@
       "version": "4.0.1",
       "integrity": "sha256-BBqYOSnAKmayRvR5mtZoCf4SlYs2ipatD/+5nQx73aw=",
       "dependencies": []
-    },
-    "typelevel-prelude": {
-      "type": "registry",
-      "version": "7.0.0",
-      "integrity": "sha256-+pHi14/40mTj/+lmCWqL0T7iXIXD1+NSg/KItyyoB0A=",
-      "dependencies": [
-        "prelude",
-        "type-equality"
-      ]
     },
     "unfoldable": {
       "type": "registry",

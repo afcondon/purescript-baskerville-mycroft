@@ -30,17 +30,15 @@ package:
     main: Test.Bridge.Main
     dependencies:
       - assert
-      - baskerville-sudoku
       - console
+      - control
       - effect
+      - integers
       - strings
+      - tuples
 workspace:
   packageSet:
     registry: 77.13.1
   extraPackages:
     baskerville-core: 0.1.3
     mycroft: 0.1.1
-    baskerville-sudoku:
-      git: "https://github.com/afcondon/purescript-baskerville.git"
-      ref: "v0.1.3"
-      subdir: "examples/sudoku"
