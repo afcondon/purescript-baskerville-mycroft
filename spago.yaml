@@ -5,7 +5,7 @@ package:
     spaces. The claim universe stays finite; the solver replaces world
     enumeration; unsat cores answer "which observations force this claim".
   publish:
-    version: 0.1.1
+    version: 0.1.2
     license: MIT
     location:
       githubOwner: afcondon
